@@ -1,3 +1,3 @@
 
 
-<img width="48" height="48" alt="mini-gif-imagen-animada-0013" src="https://github.com/user-attachments/assets/1ebcd82e-26cb-4795-839f-4e4c280e5630" />
+<img width="1850" height="1311" alt="Gemini_Generated_Image_p23rzvp23rzvp23r (1)" src="https://github.com/user-attachments/assets/53047e83-0c15-4e3c-b244-0ee99858864d" />
