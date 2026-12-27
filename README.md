@@ -6,4 +6,3 @@
 
 <img width="1850" height="1311" alt="Gemini_Generated_Image_p23rzvp23rzvp23r (1)" src="https://github.com/user-attachments/assets/53047e83-0c15-4e3c-b244-0ee99858864d" />
 
-<img width="100" height="100" alt="_" src="https://github.com/user-attachments/assets/4b50aa77-2db2-4cfc-be69-fb907ef97ed7" />
