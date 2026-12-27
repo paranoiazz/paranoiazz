@@ -40,5 +40,3 @@
 <img width="" height="200" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/6a781f0b-363a-4613-bff7-1480ccbea885" />
 
 <img width="" height="250" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/ebcfb7cd-c257-451a-a7f2-13689463616d" />
-<details>
-<summary>𝕮𝖑𝖎𝖈𝖐 </summary>
